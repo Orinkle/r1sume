@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Private workspace and generated deliverables
+resume_workspace/
+raw/
+output/
+portfolio/
+resume_kb/
+templates/private/
+
+# Generated documents and images
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.zip

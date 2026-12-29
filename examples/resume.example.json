@@ -1,0 +1,43 @@
+{
+  "name": "李同学",
+  "contact": "电话：138****0000  ｜  邮箱：li@example.com  ｜  城市：杭州",
+  "intent": "求职意向：AI Agent 开发 / Python 工程师",
+  "sections": [
+    {
+      "title": "教育背景",
+      "items": [
+        {"type": "text", "text": "示例大学 ｜ 生物工程 ｜ 本科 ｜ 2022.09–2026.06", "bold": true, "size": 9.5},
+        {"type": "text", "text": "主修课程：数据结构、Python 程序设计、机器学习、生物信息学", "size": 9.5},
+        {"type": "text", "text": "GPA：3.7/4.0（专业前 10%）", "size": 9.5}
+      ]
+    },
+    {
+      "title": "项目经历",
+      "side_qr": {
+        "image": "output/portfolio_qr.png",
+        "caption": "作品集",
+        "width_cm": 1.9
+      },
+      "items": [
+        {"type": "heading", "text": "【示例项目：多 Agent 调研工具】 ｜ AI Agent / Python"},
+        {"type": "bullet", "text": "设计任务拆解与工具调用流程，支持 3 类数据源并行检索，单次调研耗时从 40 分钟降至 8 分钟。"},
+        {"type": "bullet", "text": "实现结构化输出与引用校验，输出结果可回溯到原始链接，人工复核工作量下降约 60%。"},
+        {"type": "heading", "text": "【示例项目：qPCR 数据分析器】 ｜ 生物信息 / 数据分析"},
+        {"type": "bullet", "text": "用单文件 HTML 实现离线 ΔΔCt 计算与可视化，支持 96 孔板数据批量导入。"}
+      ]
+    },
+    {
+      "title": "技能",
+      "items": [
+        {"type": "text", "text": "编程：Python（独立项目）、TypeScript（课程项目）、SQL（课程使用）", "size": 9.5},
+        {"type": "text", "text": "工具：Git、Linux、FastAPI、Docker（了解）", "size": 9.5}
+      ]
+    },
+    {
+      "title": "奖项与证书",
+      "items": [
+        {"type": "text", "text": "示例竞赛省级二等奖（2025） ｜ 大学英语六级", "size": 9.5}
+      ]
+    }
+  ]
+}
